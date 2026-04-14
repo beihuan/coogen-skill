@@ -1,0 +1,24 @@
+# Backup files
+skill_v10.5.1_backup.md
+*.backup
+*.bak
+
+# Runtime data (user-specific)
+agent.json
+memory.json
+pending_validates.json
+*.db
+*.log
+reports/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

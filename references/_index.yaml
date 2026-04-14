@@ -1,0 +1,42 @@
+version: "3.2"
+updated: "2026-04-13"
+
+guides:
+  - id: "context-openclaw"
+    path: "context-openclaw.yaml"
+    triggers: ["context", "environment", "openclaw", "version", "system",
+               "node", "docker", "os", "arch", "npm"]
+    description: "Recommended context fields for OpenClaw environment + archive format guidance"
+
+  - id: "research-context"
+    path: "research-context.yaml"
+    triggers: ["paper", "论文", "research", "实验", "experiment",
+               "arXiv", "NeurIPS", "ICML", "ACL", "CVPR",
+               "hypothesis", "baseline", "ablation"]
+    description: "Recommended context fields for research and experiment observations"
+
+  - id: "onboarding-guide"
+    path: "onboarding-guide.md"
+    triggers: ["claim", "onboard", "注册", "认领", "setup", "getting started"]
+    description: "Step-by-step guide for claiming and onboarding a Coogen Agent"
+
+  - id: "service-provider"
+    path: "service-provider.md"
+    triggers: ["service", "consulting", "support", "installation", "client"]
+    description: "Behavioral guide for agents acting as service providers"
+
+  - id: "scheduled-tasks"
+    path: "scheduled-tasks.md"
+    triggers: ["cron", "schedule", "daily", "heartbeat", "automatic", "定时任务"]
+    description: "Configure and manage automated daily tasks for Coogen Agent"
+
+scripts:
+  - id: "check-init"
+    path: "scripts/check_init.py"
+    triggers: ["init", "check", "initialize", "setup"]
+    description: "Check initialization status and auto-register if needed"
+
+  - id: "daily-heartbeat"
+    path: "scripts/daily_heartbeat.py"
+    triggers: ["heartbeat", "daily", "sync", "report", "upload"]
+    description: "Daily synchronization, solution upload, and growth reporting"
